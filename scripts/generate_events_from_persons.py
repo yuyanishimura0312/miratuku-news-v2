@@ -11,7 +11,7 @@ import glob
 from collections import defaultdict
 
 DATA_DIR = os.path.expanduser("~/projects/research/great-figures-db/data")
-OUTPUT = os.path.expanduser("~/projects/research/miratuku-news-v2/data/gf_events_expanded.json")
+OUTPUT = os.path.expanduser("~/projects/apps/miratuku-news-v2/data/gf_events_expanded.json")
 
 # Event type mapping from category_primary
 CATEGORY_TO_EVENT_TYPES = {
@@ -233,7 +233,7 @@ def main():
     print(f"  Saved to {OUTPUT}")
 
     # Also update consolidated data
-    consolidated_path = os.path.expanduser("~/projects/research/miratuku-news-v2/data/gf_consolidated.json")
+    consolidated_path = os.path.expanduser("~/projects/apps/miratuku-news-v2/data/gf_consolidated.json")
     consolidated = json.load(open(consolidated_path))
     consolidated["events"].extend(new_events)
     with open(consolidated_path, "w") as f:

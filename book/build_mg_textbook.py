@@ -7,8 +7,8 @@ import re
 import os
 import html
 
-CHAPTERS_DIR = "/Users/nishimura+/projects/research/miratuku-news-v2/mg-textbook/chapters"
-OUTPUT_FILE = "/Users/nishimura+/projects/research/miratuku-news-v2/book/mg-textbook.html"
+CHAPTERS_DIR = "/Users/nishimura+/projects/apps/miratuku-news-v2/mg-textbook/chapters"
+OUTPUT_FILE = "/Users/nishimura+/projects/apps/miratuku-news-v2/book/mg-textbook.html"
 
 
 def md_to_html(text):

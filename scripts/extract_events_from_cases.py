@@ -14,8 +14,8 @@ from pathlib import Path
 
 # Paths
 CASES_DIR = Path("/Users/nishimura+/projects/research/great-figures-db/data")
-OUTPUT_FILE = Path("/Users/nishimura+/projects/research/miratuku-news-v2/data/gf_events_cases.json")
-CONSOLIDATED_FILE = Path("/Users/nishimura+/projects/research/miratuku-news-v2/data/gf_consolidated.json")
+OUTPUT_FILE = Path("/Users/nishimura+/projects/apps/miratuku-news-v2/data/gf_events_cases.json")
+CONSOLIDATED_FILE = Path("/Users/nishimura+/projects/apps/miratuku-news-v2/data/gf_consolidated.json")
 
 # --- Helpers ---
 

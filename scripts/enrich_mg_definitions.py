@@ -151,7 +151,7 @@ def enrich_concepts(data_file):
                                   and len(c.get('definition_ja','')) < 150])
 
 if __name__ == '__main__':
-    data_file = '/Users/nishimura+/projects/research/miratuku-news-v2/data/mg_consolidated.json'
+    data_file = '/Users/nishimura+/projects/apps/miratuku-news-v2/data/mg_consolidated.json'
     enriched, remaining_short = enrich_concepts(data_file)
     print(f"Enriched: {enriched} concepts")
     print(f"Remaining short definitions (< 150 chars): {remaining_short}")

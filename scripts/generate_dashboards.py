@@ -629,7 +629,7 @@ def gen_json_dbs():
     print("  OK GF")
 
     # MY
-    my_path = os.path.expanduser("~/projects/research/miratuku-news-v2/data/cla_myth_mapping.json")
+    my_path = os.path.expanduser("~/projects/apps/miratuku-news-v2/data/cla_myth_mapping.json")
     try:
         data = json.load(open(my_path))
         thompson_total = data.get("thompson_total", 45496)

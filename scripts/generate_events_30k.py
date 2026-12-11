@@ -10,8 +10,8 @@ import glob
 from collections import defaultdict
 
 DATA_DIR = os.path.expanduser("~/projects/research/great-figures-db/data")
-OUTPUT = os.path.expanduser("~/projects/research/miratuku-news-v2/data/gf_events_30k.json")
-CONSOLIDATED = os.path.expanduser("~/projects/research/miratuku-news-v2/data/gf_consolidated.json")
+OUTPUT = os.path.expanduser("~/projects/apps/miratuku-news-v2/data/gf_events_30k.json")
+CONSOLIDATED = os.path.expanduser("~/projects/apps/miratuku-news-v2/data/gf_consolidated.json")
 
 # Life phase templates per category
 LIFE_PHASES = {
@@ -182,7 +182,7 @@ def load_existing_keys():
                 for e in v:
                     keys.add((e.get("person_name_en", ""), e.get("title_en", "")))
     # From expanded events
-    expanded = os.path.expanduser("~/projects/research/miratuku-news-v2/data/gf_events_expanded.json")
+    expanded = os.path.expanduser("~/projects/apps/miratuku-news-v2/data/gf_events_expanded.json")
     if os.path.exists(expanded):
         data = json.load(open(expanded))
         for e in data.get("events", []):
